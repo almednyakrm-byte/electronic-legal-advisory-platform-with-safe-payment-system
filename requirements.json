@@ -1,0 +1,36 @@
+{
+  "project_name": "منصة إلكترونية للاستشارات القانونية مع نظام دفع آمن",
+  "project_type": "law_firm_management",
+  "color_palette": "slate-900 and indigo-500",
+  "modules": [
+    "lawyers",
+    "cases",
+    "payments"
+  ],
+  "pages": [
+    "index",
+    "login",
+    "register",
+    "list_lawyers",
+    "view_case",
+    "make_payment"
+  ],
+  "permissions": {
+    "guest": [
+      "index"
+    ],
+    "user": [
+      "login",
+      "register",
+      "list_lawyers"
+    ],
+    "admin": [
+      "index",
+      "login",
+      "register",
+      "list_lawyers",
+      "view_case",
+      "make_payment"
+    ]
+  }
+}
